@@ -24,6 +24,12 @@ raw schema  ──►  clean views  ──►  mart.sales_full  ──►  Barak
 | `06_validation_checks.sql` | Post-load data quality and row-count validation queries |
 | `Baraka Supermarket.xlsx` | Interactive Excel dashboard connected to PostgreSQL `mart` views |
 
+
+
+<img width="1732" height="776" alt="dashboard_preview png" src="https://github.com/user-attachments/assets/d90230ab-7122-4fb8-bd9a-fc263f4557f5" />
+
+
+
 ## Validation Checks (`06_validation_checks.sql`)
 
 - Total row counts across `raw.sales`, `raw.sale_items`, and `mart.sales_full`
@@ -44,4 +50,4 @@ raw schema  ──►  clean views  ──►  mart.sales_full  ──►  Barak
 ## Author
 
 **Ruzimurod Dusmurodov**  
-GitHub: [@studious-palm-tree](https://github.com/studious-palm-tree)![Uploading dashboard_preview.png.png…]()
+GitHub: [@studious-palm-tree](https://github.com/studious-palm-tree)
