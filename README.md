@@ -12,9 +12,7 @@ raw schema  ──►  clean views  ──►  mart.sales_full  ──►  Barak
 - **Database:** PostgreSQL (`supermarket`) *(Note: written in PostgreSQL syntax with separate schemas; not designed for MySQL)*
 - **SQL Client:** DBeaver
 - **BI & Reporting:** Microsoft Excel (`Baraka Supermarket.xlsx` — PivotTables, PivotCharts, Slicers, ODBC / Power Query connection)
-- **Observed `mart.sales_full` row count:** `45,452` rows<img width="1722" height="772" alt="dashboard_preview png (3)" src="https://github.com/user-attachments/assets/ae49c2e6-c697-4690-b5e3-0cfe85081a21" />
-
-
+- **Observed `mart.sales_full` row count:** `45,452` rows
 
 ## Repository Structure
 
@@ -46,5 +44,4 @@ raw schema  ──►  clean views  ──►  mart.sales_full  ──►  Barak
 ## Author
 
 **Ruzimurod Dusmurodov**  
-GitHub: [@studious-palm-tree](https://github.com/studious-palm-tree)
-
+GitHub: [@studious-palm-tree](https://github.com/studious-palm-tree)![Uploading dashboard_preview.png.png…]()
